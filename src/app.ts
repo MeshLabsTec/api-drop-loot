@@ -21,7 +21,7 @@ app.setValidatorCompiler(validatorCompiler);
 app.setSerializerCompiler(serializerCompiler);
 
 app.register(cors, {
-  origin: ["https://lootlab.xyz", "https://bright-taffy-598d3b.netlify.app", "http://localhost:3000"],
+  origin: ["https://lootlab.xyz", "https://bright-taffy-598d3b.netlify.app", "http://localhost:3000", "https://flourishing-nougat-556ddf.netlify.app"],
   credentials: true,
 });
 
